@@ -1,0 +1,100 @@
+body {
+    background-image: url("IMG_2439.jpg");
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(255, 255, 255);
+}
+
+.content {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    width: 500px;
+    height: 600px;
+    border-radius: 20px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 220px;
+    padding: 10px 20px;
+    background-color: rgb(234, 239, 240);
+    border-radius: 20px;
+    font-size: medium;
+    border: none;
+}
+
+button {
+    border-radius: 30px;
+    padding: 10px 16px;
+    margin-left: 5px;
+    background-color: rgb(234, 239, 240);
+    border: none;
+}
+
+#user-input {
+    color: aliceblue;
+    font-weight: bolder;
+    font-size: 30px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+#emoji-El {
+    font-size: 100px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+#disp-temp {
+    font-size: 70px;
+    margin: 0 0 20px 0;
+}
+
+#line {
+    width: 100%;
+    height: 1px;
+    margin: 20px 0;
+    background: rgba(255, 255, 255, 0.37);
+}
+
+#card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#line2 {
+    width: 1px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.37);
+}
+
+#wind, #FL {
+    padding-top: 0;
+    font-size: 30px;
+    margin-top: 0px;
+}
+
+#display{
+    display: none;
+}
+.label{
+    color: rgba(255, 255, 255, 0.671);
+}
